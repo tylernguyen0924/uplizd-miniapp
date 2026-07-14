@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Uplizd Unicorn - All Tests">
+    <test name="Unicorn Home - Health Check">
+        <classes>
+            <class name="tests.UnicornHomeTest">
+                <methods>
+                    <include name="UnicornHome_HealthCheck"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Home - Smoke Test">
+        <classes>
+            <class name="tests.UnicornHomeTest">
+                <methods>
+                    <include name="UnicornHome_SmokeTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Home - Header Navigation">
+        <classes>
+            <class name="tests.UnicornHomeTest">
+                <methods>
+                    <include name="UnicornHome_HeaderNavTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Home - Hero CTA Test">
+        <classes>
+            <class name="tests.UnicornHomeTest">
+                <methods>
+                    <include name="UnicornHome_HeroCTATest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Home - Footer Navigation">
+        <classes>
+            <class name="tests.UnicornHomeTest">
+                <methods>
+                    <include name="UnicornHome_FooterNavTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Home - Contact Form Submission">
+        <classes>
+            <class name="tests.UnicornHomeTest">
+                <methods>
+                    <include name="UnicornHome_ContactFormTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Blog - Health Check">
+        <classes>
+            <class name="tests.UnicornBlogTest">
+                <methods>
+                    <include name="UnicornBlog_HealthCheck"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Blog - Random Post &amp; Verify Detail">
+        <classes>
+            <class name="tests.UnicornBlogTest">
+                <methods>
+                    <include name="UnicornBlog_RandomPostAndVerifyDetail"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Unicorn Blog - Search &amp; Verify Detail">
+        <classes>
+            <class name="tests.UnicornBlogTest">
+                <methods>
+                    <include name="UnicornBlog_SearchAndVerifyDetail"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

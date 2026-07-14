@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd">-->
+<suite name="Uplizd GO - All Tests">
+
+    <!-- ════════════════════════════════════════════ HOME PAGE (EN) ══ -->
+
+    <test name="Home - Health Check (English)">
+        <classes>
+            <class name="tests.HomeTest">
+                <methods>
+                    <include name="HomePage_Eng_HealthCheck"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Home - Smoke Test (English)">
+        <classes>
+            <class name="tests.HomeTest">
+                <methods>
+                    <include name="HomePage_Eng_SmokeTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Home - Header Navigation (English)">
+        <classes>
+            <class name="tests.HomeTest">
+                <methods>
+                    <include name="HomePage_Eng_HeaderNavTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ════════════════════════════════════════════ HOME PAGE FOOTER ══ -->
+
+    <test name="Home - Footer Navigation (English)">
+        <classes>
+            <class name="tests.HomeTest">
+                <methods>
+                    <include name="HomePage_Eng_FooterNavTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Home - Solution Templates Verify (English)">
+        <classes>
+            <class name="tests.HomeTest">
+                <methods>
+                    <include name="HomePage_Eng_SolutionTemplatesVerifyTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ════════════════════════════════════════════ HOME PAGE (VI) ══ -->
+
+    <test name="Home - Smoke Test (Vietnamese)">
+        <classes>
+            <class name="tests.HomeTest">
+                <methods>
+                    <include name="HomePage_VI_SmokeTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ══════════════════════════════════════════════════ BLOG ══ -->
+
+    <test name="Blog - Navigate To Blogs Page (English)">
+        <classes>
+            <class name="tests.BlogTest">
+                <methods>
+                    <include name="blog_Eng_NavigateToBlogsPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Blog - Random Post And Verify Detail (English)">
+        <classes>
+            <class name="tests.BlogTest">
+                <methods>
+                    <include name="blog_Eng_RandomPostAndVerifyDetail"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

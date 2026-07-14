@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd">
+<suite name="Uplizd GO - Auth Tests">
+
+    <!-- ═══════════════════════════════════════════════════ AUTH ══ -->
+
+    <test name="Auth - Register New Account With Valid Data">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Register_NewAccount_WithValidData"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Login With Valid Credentials">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Login_WithValidCredentials"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Register From Header Verify Student Status With Valid Data">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Register_FromHeaderVerifyStudentStatus_WithValidData"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Login From Header Verify Student Status With Valid Credentials">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Login_FromHeaderVerifyStudentStatus_WithValidCredentials"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Forgot Password Request OTP And Verify">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_ForgotPassword_RequestOtpAndVerify"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Login With Google">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Login_WithGoogle"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Login With Google From Login Popup">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Login_WithGoogle_FromLoginPopup"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Login With GitHub">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Login_WithGitHub"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Auth - Login With GitHub From Login Popup">
+        <classes>
+            <class name="tests.AuthTest">
+                <methods>
+                    <include name="auth_Login_WithGitHub_FromLoginPopup"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

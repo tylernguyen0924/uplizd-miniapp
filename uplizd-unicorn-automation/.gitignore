@@ -1,0 +1,16 @@
+target/
+test-output/
+playwright-traces/
+screenshots/
+videos/
+.env
+.env.*
+!.env.example
+.idea/
+rules/coding_rules.md
+rules/
+config/local*.properties
+config/*secret*.properties
+config/*credentials*.properties
+.DS_Store
+*.log
